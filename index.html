@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Relay • A driver canceled. Can 42 meals still get there on time?</title>
+    <meta
+      name="description"
+      content="Watch a dispatcher repair a Christmas Eve meal run, approve the new routes in OpenClaw and test a second cancellation. A 67-second demo with captions."
+    />
+    <meta property="og:image" content="https://matei02355.github.io/relay-openclaw/poster.jpg" />
+    <link rel="icon" href="relay.svg" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #192126;
+        background: #faf9f6;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      main {
+        width: min(94%, 1060px);
+        margin: auto;
+        padding: 20px 0 30px;
+      }
+      header,
+      footer,
+      .brand,
+      .links,
+      a,
+      nav,
+      button,
+      header div {
+        display: flex;
+        align-items: center;
+      }
+      header,
+      footer {
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .brand {
+        gap: 9px;
+        font-size: 26px;
+        font-weight: 780;
+        letter-spacing: -1.6px;
+      }
+      .brand img {
+        width: 34px;
+      }
+      .brand small {
+        border-left: 1px solid #d6d7d2;
+        margin-left: 10px;
+        padding-left: 17px;
+        font-size: 13px;
+        font-weight: 550;
+        letter-spacing: 0;
+        color: #536168;
+      }
+      a,
+      button {
+        gap: 7px;
+        cursor: pointer;
+        font-family: inherit;
+        line-height: 1.35;
+        color: inherit;
+        text-decoration: none;
+      }
+      a {
+        font-size: 14px;
+        font-weight: 600;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #12759f;
+        outline-offset: 3px;
+      }
+      header a {
+        padding: 10px 15px;
+        border-radius: 12px;
+        background: #1a2226;
+        color: white;
+      }
+      header svg {
+        width: 16px;
+      }
+      h1 {
+        font-size: clamp(23px, 3.8vw, 42px);
+        line-height: 1.13;
+        letter-spacing: -0.045em;
+        margin: 28px 0 18px;
+        font-weight: 740;
+      }
+      h1 span {
+        color: #c63d10;
+      }
+      section {
+        position: relative;
+        background: #141d22;
+        border: 1px solid #1c28242a;
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px #15293813;
+      }
+      video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16/9;
+      }
+      #start {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: #ed4b1b;
+        color: white;
+        gap: 12px;
+        border: 3px solid white;
+        padding: 15px 24px;
+        border-radius: 99px;
+        box-shadow: 0 5px 25px #151c2440;
+        font-size: 16px;
+        font-weight: 650;
+        white-space: nowrap;
+      }
+      #start:hover {
+        background: #c43a0d;
+      }
+      #start[hidden] {
+        display: none;
+      }
+      nav {
+        margin: 18px 0 22px;
+        gap: 10px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+      }
+      nav button {
+        border: 1px solid #dcdeda;
+        background: white;
+        font-size: 14px;
+        font-weight: 570;
+        border-radius: 11px;
+        text-align: left;
+        padding: 13px;
+        gap: 10px;
+        min-height: 100%;
+      }
+      button span {
+        font-variant-numeric: tabular-nums;
+        color: #bb360a;
+        font-size: 13px;
+        font-weight: 650;
+      }
+      nav button:hover,
+      nav button[aria-current] {
+        background: #fff1e9;
+        border-color: #f5baa5;
+      }
+      footer {
+        color: #576266;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      .links {
+        gap: 20px;
+      }
+      .links a {
+        font-size: 13px;
+      }
+      @media (max-width: 740px) {
+        nav {
+          grid-template-columns: 1fr 1fr;
+          gap: 7px;
+        }
+        nav button {
+          font-size: 13px;
+          padding: 10px;
+          gap: 6px;
+        }
+        .brand small {
+          display: none;
+        }
+        header a {
+          font-size: 13px;
+        }
+        h1 span {
+          display: block;
+        }
+        main {
+          padding-top: 16px;
+        }
+        section {
+          border-radius: 11px;
+        }
+        #start {
+          padding: 10px 16px;
+          font-size: 14px;
+        }
+        footer {
+          gap: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">
+          <img src="relay.svg" alt="" />Relay <small>OpenClaw Challenge · Workshop Wonders</small>
+        </div>
+        <a href="https://github.com/Matei02355/relay-openclaw"
+          >View on GitHub
+          <svg
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M3 13 13 3M4 3h9v9" /></svg
+        ></a>
+      </header>
+      <h1>A driver canceled. <span>42 meals need a ride.</span></h1>
+      <section aria-label="Relay walkthrough">
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          poster="poster.jpg"
+          aria-label="Christmas Eve dispatch in Relay, with narration and captions"
+          src="Relay-demo.mp4"
+        >
+          <track kind="captions" label="English" src="Relay-demo.vtt" srclang="en" />
+          <a href="Relay-demo.mp4">Watch the MP4</a>
+        </video>
+        <button id="start" type="button" hidden>
+          <svg width="17" height="19" viewBox="0 0 17 19" fill="currentColor" aria-hidden="true">
+            <path d="M2 1 16 9.5 2 18Z" /></svg
+          >Play demo · 1:07
+        </button>
+      </section>
+      <nav aria-label="Jump to a chapter">
+        <button data-t="0"><span>0:00</span>The cancellation</button>
+        <button data-t="17"><span>0:17</span>OpenClaw tools</button>
+        <button data-t="27"><span>0:27</span>Review &amp; approval</button>
+        <button data-t="45"><span>0:45</span>Stress test</button>
+      </nav>
+      <footer>
+        <div>
+          Fictional meal run in Portland, Oregon. Map data ©
+          <a href="https://www.openstreetmap.org/copyright" style="display: inline; font-size: inherit"
+            >OpenStreetMap contributors</a
+          >.
+        </div>
+        <div class="links">
+          <a href="https://github.com/Matei02355/relay-openclaw/blob/main/submission/Relay-demo.srt"
+            >Transcript</a
+          ><a href="Relay-demo.mp4" download>Download MP4 ↓</a>
+        </div>
+      </footer>
+    </main>
+    <script>
+      const video = document.querySelector('video')
+      const start = document.querySelector('#start')
+      const chapters = [...document.querySelectorAll('nav button')]
+      const play = () =>
+        video.play().catch(() => {
+          start.hidden = true
+        })
+      start.hidden = false
+      start.onclick = play
+      video.onplay = () => {
+        start.hidden = true
+      }
+      video.onended = () => {
+        start.hidden = false
+        start.textContent = 'Replay demo'
+      }
+      video.ontimeupdate = () => {
+        const current = chapters.filter((c) => +c.dataset.t <= video.currentTime).pop()
+        for (const chapter of chapters) {
+          if (chapter === current) chapter.setAttribute('aria-current', 'true')
+          else chapter.removeAttribute('aria-current')
+        }
+      }
+      function seek() {
+        const match = location.hash.match(/^#t=(\d+)$/)
+        if (!match || +match[1] >= 67) return
+        video.currentTime = +match[1]
+        start.textContent =
+          'Play from ' + Math.floor(+match[1] / 60) + ':' + (+match[1] % 60).toString().padStart(2, '0')
+      }
+      video.addEventListener('loadedmetadata', seek, { once: true })
+      if (video.readyState >= 1) seek()
+      window.addEventListener('hashchange', seek)
+      chapters.forEach(
+        (button) =>
+          (button.onclick = () => {
+            video.currentTime = +button.dataset.t
+            play()
+          }),
+      )
+    </script>
+  </body>
+</html>
