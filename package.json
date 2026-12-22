@@ -1,0 +1,39 @@
+{
+  "name": "relay-dispatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0 <25 || >=26.1.0"
+  },
+  "scripts": {
+    "start": "npm run build && node scripts/start.mjs",
+    "dev": "node scripts/start.mjs --dev",
+    "build": "vite build",
+    "test": "node --test tests/*.test.mjs",
+    "test:gateway": "npm run build && node tests/system.mjs",
+    "test:browser": "npm run build && node tests/system.mjs --browser"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@openclaw/lobster": "2026.12.17",
+    "lucide-react": "1.95.0",
+    "openclaw": "2026.12.17",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "8.4.5"
+  },
+  "devDependencies": {
+    "node": "26.15.1",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3"
+  },
+  "overrides": {
+    "openclaw": {
+      "npm": "12.2.3",
+      "parse5": "8.1.1",
+      "minimatch": "11.0.21"
+    }
+  }
+}

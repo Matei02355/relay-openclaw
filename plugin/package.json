@@ -1,0 +1,9 @@
+{
+  "name": "relay-dispatch-plugin",
+  "type": "module",
+  "version": "1.0.0",
+  "openclaw": {
+    "extensions": ["./index.mjs"],
+    "compat": { "pluginApi": ">=2026.12.17" }
+  }
+}

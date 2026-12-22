@@ -1,0 +1,9 @@
+{
+  "id": "relay",
+  "name": "Relay",
+  "description": "Volunteer meal dispatch with verified handoffs",
+  "activation": { "onStartup": true },
+  "skills": ["./skills"],
+  "contracts": { "tools": ["relay_board", "relay_edit", "relay_inspect", "relay_plan", "relay_stress", "relay_verify", "relay_publish"] },
+  "configSchema": { "type": "object", "additionalProperties": false, "properties": {} }
+}

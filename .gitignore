@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.relay/
+.local/
+.DS_Store
+*.log
+.env*
+Relay.zip
+submission/Checklist.md
+submission/DEV-post.md
+submission/Relay-demo.mp4

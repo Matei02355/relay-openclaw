@@ -1,0 +1,172 @@
+{
+  "title": "Two cancellations",
+  "date": "2026-12-24",
+  "start": 990,
+  "kitchen": {
+    "name": "Rose City Kitchen",
+    "xy": [
+      19,
+      39
+    ]
+  },
+  "drivers": [
+    {
+      "name": "Alex Morgan",
+      "face": 0,
+      "cap": 50,
+      "end": 58,
+      "active": false,
+      "ids": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Maya Brooks",
+      "face": 1,
+      "cap": 58,
+      "end": 58,
+      "active": true,
+      "ids": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "Daniel Park",
+      "face": 2,
+      "cap": 58,
+      "end": 60,
+      "active": true,
+      "ids": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "name": "Sofia Reyes",
+      "face": 3,
+      "cap": 60,
+      "end": 60,
+      "active": false,
+      "ids": [
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "name": "Eliot Commons",
+      "meals": 12,
+      "due": 24,
+      "xy": [
+        -526,
+        -1562
+      ]
+    },
+    {
+      "name": "Irvington House",
+      "meals": 16,
+      "due": 40,
+      "xy": [
+        508,
+        -2357
+      ]
+    },
+    {
+      "name": "Grant Park Hall",
+      "meals": 14,
+      "due": 54,
+      "xy": [
+        2106,
+        -2005
+      ]
+    },
+    {
+      "name": "Old Town Pantry",
+      "meals": 18,
+      "due": 20,
+      "xy": [
+        -1294,
+        -209
+      ]
+    },
+    {
+      "name": "Pearl Place",
+      "meals": 10,
+      "due": 35,
+      "xy": [
+        -2393,
+        -974
+      ]
+    },
+    {
+      "name": "Thurman House",
+      "meals": 16,
+      "due": 52,
+      "xy": [
+        -3375,
+        -1797
+      ]
+    },
+    {
+      "name": "Buckman Center",
+      "meals": 16,
+      "due": 23,
+      "xy": [
+        1446,
+        441
+      ]
+    },
+    {
+      "name": "Laurelhurst Lodge",
+      "meals": 12,
+      "due": 40,
+      "xy": [
+        2846,
+        -616
+      ]
+    },
+    {
+      "name": "Belmont Hall",
+      "meals": 10,
+      "due": 55,
+      "xy": [
+        3399,
+        1174
+      ]
+    },
+    {
+      "name": "Hawthorne House",
+      "meals": 20,
+      "due": 24,
+      "xy": [
+        332,
+        1388
+      ]
+    },
+    {
+      "name": "Ladd’s Addition",
+      "meals": 8,
+      "due": 41,
+      "xy": [
+        1357,
+        2445
+      ]
+    },
+    {
+      "name": "South Waterfront",
+      "meals": 16,
+      "due": 55,
+      "xy": [
+        -1388,
+        2415
+      ]
+    }
+  ]
+}
